@@ -1,23 +1,28 @@
 <!DOCTYPE html>
-<html lang=ja>
+<html lang="ja">
     <head>
         <meta charset="UTF-8">
         <title>ましゅまろ / mashu</title>
-        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="./css/common.css">
+        <link rel="stylesheet" href="./css/top.css">
     </head>
     <body>
-        <main>
-            <section class="top">
-                <img src="./img/mashulogo.svg" alt="mashulogo" class="mashulogo"><br>
-                
-                <p class="sub-title">
-                    Web Designer（笑）
-                </p>
-
+        <header>
+            <a href="#top"><img src="./img/mashulogo.svg" alt="mashulogo" class="head-logo"></a>
+            
+            <div class="header-right">
+                <a href="./post.html" class="head-menu">Posts</a>
                 <div class="social-links">
-                    <a href="https://scratch.mit.edu/users/mashu_Official/"><img src="./img/Scratchlogo.svg" alt="Scratchlogo" class="social-logo"></img></a>
-                    <a href="https://github.com/mashu1427"><img src="./img/GitHublogo.svg" alt="GitHublogo" class="social-logo"></img></a>
+                    <a href="https://scratch.mit.edu/users/mashu_Official/"><img src="./img/Scratchlogo.svg" alt="Scratchlogo" class="social-logo"></a>
+                    <a href="https://github.com/mashu1427"><img src="./img/GitHublogo.svg" alt="GitHublogo" class="social-logo"></a>
                 </div>
+            </div>
+        </header>
+
+        <main>
+            <section class="top" id="top">
+                <img src="./img/mashulogo.svg" alt="mashulogo" class="mashulogo">
+                <p class="sub-title">いろいろ作ってます。</p>
 
                 <div class="scroll">
                     <span>SCROLL</span>
@@ -25,18 +30,17 @@
                 </div>
             </section>
 
-            <section class="about">
+            <section class="about" id="about">
+                <h2>About</h2>
                 <p>
-                    ここにはなにかしら書くつもりです
+                    ましゅまろ / mashu<br>
+                    Scratchを中心に活動していた人間。
                 </p>
             </section>
         </main>
 
         <footer>
-            &copy; 2026 mashu
-            <p>
-                Scratch is not affiliated with or endorsed by the Scratch Foundation.
-            </p>
+            <p>&copy; 2026 mashu</p>
         </footer>
     </body>
 </html>
